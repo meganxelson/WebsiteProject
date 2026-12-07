@@ -11,20 +11,22 @@ body{
 
 }
 nav {
-  scroll-target-group: auto;
-  scroll-target-margin: 0px;
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+height: 75px;
+padding: 0 20px;
+box-sizing: border-box;
+}
+
+
+
 }
   nav a:target-current {
   color: #F6C2CF;
   background-color: #F6C2CF;
   font-weight: bold;
-  
-    margin: 10px 50px;
-
-}
- 
-#navbar .nav-pills .nav-link {
-    margin: 10px 50px;
 }
  
 
