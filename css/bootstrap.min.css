@@ -6,5 +6,28 @@
 /*# sourceMappingURL=bootstrap.min.css.map */
 body{
     background-color: #F6C2CF;
+    padding-top: 75px;
 
+
+}
+nav {
+  scroll-target-group: auto;
+  scroll-target-margin: 0px;
+}
+  nav a:target-current {
+  color: #F6C2CF;
+  background-color: #F6C2CF;
+  font-weight: bold;
+  
+    margin: 10px 50px;
+
+}
+ 
+#navbar .nav-pills .nav-link {
+    margin: 10px 50px;
+}
+ 
+
+.topRow {
+    margin-top: 25px;
 }

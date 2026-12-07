@@ -6,3 +6,9 @@ body{
 .welcome-img {
     margin-top: 40px;
 }
+#navbar .nav-pills .nav-link.active {
+    background-color: #F6C2CF;
+    color: #000000;
+    margin: 25px;
+}
+

@@ -12,27 +12,28 @@
 <body>
 
 
-<nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav id="navbar" class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark">
+
   <div class="container">
   <a class="navbar-brand" href="#">Portfolio</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="background-color: white;">
       <span class="navbar-toggler-icon"></span>
-     
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-  <ul class="nav nav-pills">
+      <ul class="navbar-nav nav-pills mx-auto">
+  <ul class="nav nav-pills justify-content-center" id="navbar">
+
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading1">home</a>
+      <a class="nav-link" href="#scrollspyHeading1" style="color:white;">home </a>
     </li>
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading2">Self Introduction</a>
+      <a class="nav-link" href="#scrollspyHeading2" style="color:white;">Self Intro</a>
     </li>
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading3">Graphic Compositions</a>
+      <a class="nav-link" href="#scrollspyHeading3" style="color:white;">Compositions</a>
     </li>
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading4">Other Work</a>
+      <a class="nav-link" href="#scrollspyHeading4" style="color:white;">Other Work</a>
     </li>
     <li class="nav-item dropdown">
       <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
@@ -48,8 +49,7 @@
 
 
 
-
-<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="0" class="scrollspy-example" tabindex="0">
+<div data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="0" class="scrollspy-example" tabindex="0">
   <h4 id="scrollspyHeading1"></h4>
   <p>
 
@@ -71,8 +71,10 @@
 
   <h4 id="scrollspyHeading3">Third heading</h4>
   <p>...</p>
+
   <h4 id="scrollspyHeading4">Fourth heading</h4>
   <p>...</p>
+
   <h4 id="scrollspyHeading5">Fifth heading</h4>
   <p>...</p>
 </div>
