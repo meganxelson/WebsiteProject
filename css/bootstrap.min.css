@@ -21,15 +21,3 @@ box-sizing: border-box;
 }
 
 
-
-}
-  nav a:target-current {
-  color: #F6C2CF;
-  background-color: #F6C2CF;
-  font-weight: bold;
-}
- 
-
-.topRow {
-    margin-top: 25px;
-}

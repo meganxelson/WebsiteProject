@@ -16,3 +16,14 @@ body{
     color: #000000;
 }
 
+.stargroup2-img {
+    margin-top: 0px;
+}
+.scrollspy-example {
+    margin-bottom: 450px;
+}
+
+h3 {
+    text-align: center;
+    font-style: bold;
+}
