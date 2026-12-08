@@ -11,6 +11,8 @@ body{
 
 }
 nav {
+    display: flex;
+    flex-wrap: wrap;
 position: fixed;
 top: 0;
 left: 0;
