@@ -10,18 +10,19 @@ body{
 .welcome-img {
     margin-top: 40px;
 }
-
 #navbar .nav-pills .nav-link {
     display: flex;
     flex-wrap: wrap; 
     color: #ffffff;
     margin: 0 10px;
+    
 }
 #navbar .nav-pills .nav-link.active {
 
     background-color: #F6C2CF;
     color: #000000;
 }
+
 
 .stargroup2-img {
     margin-top: 0px;
@@ -30,14 +31,16 @@ body{
     margin-bottom: 450px;
 }
 
-
-
-
 #navbar .navbar-collapse .nav-link {
+    text-align: center;
     background-color: #282828;
     color: #ffffff;
     margin: 0px 0;
     position: top;
+    overflow-y: auto;
+    max-height: 100px;
+
+    
 }
 
 .compositions-section {
